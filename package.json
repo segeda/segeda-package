@@ -1,0 +1,17 @@
+{
+  "name": "@segeda/package",
+  "version": "1.0.0",
+  "description": "Dummy balíček pro demo instalace přes git (bez npm registry)",
+  "type": "module",
+  "exports": "./index.js",
+  "files": [
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
