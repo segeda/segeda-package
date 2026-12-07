@@ -1,6 +1,6 @@
 {
   "name": "@segeda/package",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Dummy balíček pro demo instalace přes git (bez npm registry)",
   "type": "module",
   "exports": "./index.js",

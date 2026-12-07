@@ -6,13 +6,13 @@ Dummy JS balíček, který **není na npmjs.com**. Instaluje se přímo z git re
 
 ```bash
 # konkrétní commit (doporučeno, neměnné)
-npm install github:GITHUB_USER/segeda-package#<plný-40znakový-SHA>
+npm install github:segeda/segeda-package#<plný-40znakový-SHA>
 
 # tag
-npm install github:GITHUB_USER/segeda-package#v1.0.0
+npm install github:segeda/segeda-package#v1.0.1
 
 # semver rozsah nad git tagy
-npm install "github:GITHUB_USER/segeda-package#semver:^1.0.0"
+npm install "github:segeda/segeda-package#semver:^1.0.0"
 ```
 
 ## Použití
@@ -20,7 +20,7 @@ npm install "github:GITHUB_USER/segeda-package#semver:^1.0.0"
 ```js
 import { greet } from '@segeda/package';
 
-console.log(greet('Segeda')); // Ahoj, Segeda! (@segeda/package v1.0.0)
+console.log(greet('Segeda')); // Ahoj, Segeda! (@segeda/package v1.0.1)
 ```
 
 ## Poznámky
